@@ -1,0 +1,79 @@
+SUN
+
+The Sun is the star at the center of the Solar System. It is a nearly perfect sphere of hot plasma, heated to incandescence by nuclear fusion reactions in its core. The Sun radiates this energy mainly as light, ultraviolet, and infrared radiation, and is the most important source of energy for life on Earth.
+
+The Sun's diameter is about 1.39 million kilometers, or 109 times that of Earth. Its mass is about 330,000 times that of Earth, comprising about 99.86% of the total mass of the Solar System. Roughly three-quarters of the Sun's mass consists of hydrogen; the rest is mostly helium, with much smaller quantities of heavier elements.
+
+EARTH
+
+Earth is the third planet from the Sun and the only astronomical object known to harbor life. While large volumes of water can be found throughout the Solar System, only Earth sustains liquid surface water. About 71% of Earth's surface is made up of the ocean, dwarfing Earth's polar ice, lakes, and rivers.
+
+The remaining 29% of Earth's surface is land, consisting of continents and islands. Earth's interior remains active with a solid iron inner core, a liquid outer core that generates Earth's magnetic field, and a convecting mantle that drives plate tectonics.
+
+INDIA
+
+India, officially the Republic of India, is a country in South Asia. It is the seventh-largest country by area, the second-most populous country, and the most populous democracy in the world. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west; China, Nepal, and Bhutan to the north; and Bangladesh and Myanmar to the east.
+
+Modern India's history began with the Indus Valley Civilization and later the Vedic period. The country has a rich cultural heritage spanning thousands of years. India gained independence from British rule in 1947 and became a secular democratic republic in 1950.
+
+FRANCE
+
+France, officially the French Republic, is a country primarily located in Western Europe. It also includes overseas regions and territories in the Americas and the Atlantic, Pacific and Indian Oceans. Its metropolitan area extends from the Rhine to the Atlantic Ocean and from the Mediterranean Sea to the English Channel and the North Sea.
+
+France has been a major power in Europe and around the world for several centuries. During the 17th and 18th centuries, France colonized great parts of North America and Southeast Asia. The French Revolution of 1789 overthrew the monarchy and established the French Republic.
+
+TAJ MAHAL
+
+The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in the Indian city of Agra. It was commissioned in 1631 by the Mughal emperor Shah Jahan to house the tomb of his favorite wife, Mumtaz Mahal. It also houses the tomb of Shah Jahan himself.
+
+The tomb is the centerpiece of a 17-hectare complex, which includes a mosque and a guest house, and is set in formal gardens bounded on three sides by a crenellated wall. Construction of the mausoleum was essentially completed in 1643, but work continued on other phases of the project for another 10 years. The Taj Mahal was designated as a UNESCO World Heritage Site in 1983.
+
+TESLA
+
+Tesla, Inc. is an American multinational automotive and clean energy company headquartered in Austin, Texas. Tesla designs and manufactures electric vehicles, battery energy storage from home to grid-scale, solar panels and solar roof tiles, and related products and services.
+
+Tesla was incorporated in July 2003 by Martin Eberhard and Marc Tarpenning as Tesla Motors. The company's name is a tribute to inventor and electrical engineer Nikola Tesla. Elon Musk became the largest shareholder in 2004 with a $6.5 million investment. He has served as CEO since 2008.
+
+APPLE INC
+
+Apple Inc. is an American multinational technology company headquartered in Cupertino, California. Apple is the world's largest technology company by revenue and, since January 2021, the world's most valuable company. As of 2022, Apple is the fourth-largest personal computer vendor by unit sales and second-largest mobile phone manufacturer.
+
+Apple was founded as Apple Computer Company on April 1, 1976, by Steve Jobs, Steve Wozniak and Ronald Wayne to develop and sell Wozniak's Apple I personal computer. It was incorporated by Jobs and Wozniak as Apple Computer, Inc. in 1977 and the company's next computer, the Apple II, became a best seller.
+
+COVID-19
+
+Coronavirus disease 2019 (COVID-19) is a contagious disease caused by the virus SARS-CoV-2. The first known case was identified in Wuhan, China, in December 2019. The disease spread worldwide, leading to the COVID-19 pandemic.
+
+Symptoms of COVID-19 are variable, but often include fever, cough, headache, fatigue, breathing difficulties, loss of smell, and loss of taste. Symptoms may begin one to fourteen days after exposure to the virus. At least a third of people who are infected do not develop noticeable symptoms.
+
+The virus is primarily spread between people during close contact, most often via small droplets produced by coughing, sneezing, and talking. The World Health Organization declared the outbreak a public health emergency of international concern on 30 January 2020, and a pandemic on 11 March 2020.
+
+BARACK OBAMA
+
+Barack Hussein Obama II is an American politician who served as the 44th president of the United States from 2009 to 2017. A member of the Democratic Party, he was the first African-American president of the United States. Obama previously served as a U.S. senator representing Illinois from 2005 to 2008 and as an Illinois state senator from 1997 to 2004.
+
+Obama was born in Honolulu, Hawaii. After graduating from Columbia University in 1983, he worked as a community organizer in Chicago. In 1988, he enrolled in Harvard Law School, where he was the first black president of the Harvard Law Review. After graduating, he became a civil rights attorney and an academic, teaching constitutional law at the University of Chicago Law School from 1992 to 2004.
+
+MOUNT EVEREST
+
+Mount Everest is Earth's highest mountain above sea level, located in the Mahalangur Himal sub-range of the Himalayas. The China–Nepal border runs across its summit point. Its elevation of 8,848.86 m was most recently established in 2020 by the Chinese and Nepali authorities.
+
+Mount Everest attracts many climbers, including highly experienced mountaineers. There are two main climbing routes, one approaching the summit from the southeast in Nepal and the other from the north in Tibet. While not posing substantial technical climbing challenges on the standard route, Everest presents dangers such as altitude sickness, weather, and wind, as well as hazards from avalanches and the Khumbu Icefall.
+
+The first documented ascent of Everest was on 29 May 1953 by Tenzing Norgay and Edmund Hillary using the southeast ridge route. They were part of the ninth British expedition to Everest, led by John Hunt.
+
+WORLD WAR II
+
+World War II or the Second World War, often abbreviated as WWII or WW2, was a global conflict that lasted from 1939 to 1945. The vast majority of the world's countries, including all of the great powers, fought as part of two opposing military alliances: the Allies and the Axis.
+
+World War II was by far the deadliest conflict in history, resulting in an estimated 70 to 85 million fatalities. The direct cause of the war was Nazi Germany's invasion of Poland on 1 September 1939. The war in Europe concluded with the liberation of German-occupied territories and the invasion of Germany by the Western Allies and the Soviet Union.
+
+The war in Asia ended on 15 August 1945 when Japan agreed to surrender. World War II fundamentally altered the political alignment and social structure of the globe. The United Nations was established to foster international cooperation and prevent future conflicts.
+
+PYTHON LANGUAGE
+
+Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.
+
+Python was created by Guido van Rossum and first released in 1991. Python 2.0 was released in 2000 and introduced new features such as list comprehensions and a cycle-detecting garbage collection system. Python 3.0, released in 2008, was a major revision not completely backward-compatible with earlier versions.
+
+Python is widely used in data science, machine learning, web development, automation, and scientific computing. Its extensive standard library and vast ecosystem of third-party packages make it suitable for a wide range of applications.
